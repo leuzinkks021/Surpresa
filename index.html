@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surpresa 😏</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        background-color: #ffefff;
+        padding: 50px;
+    }
+    h1 {
+        font-size: 2em;
+        color: #ff00aa;
+    }
+    button {
+        background-color: #ff00aa;
+        color: white;
+        border: none;
+        padding: 15px 30px;
+        font-size: 1.2em;
+        cursor: pointer;
+        border-radius: 10px;
+    }
+    button:hover {
+        background-color: #e00090;
+    }
+    .mensagem {
+        margin-top: 30px;
+        font-size: 2em;
+        display: none;
+        color: #222;
+    }
+    .stickers img {
+        width: 100px;
+        margin: 10px;
+    }
+</style>
+</head>
+<body>
+
+<h1>Tenho uma surpresa pra você 😏</h1>
+<button onclick="mostrarMensagem()">Clique aqui</button>
+
+<div class="mensagem" id="mensagem">
+    😂😂😂 Você é muito burra 😂😂😂
+    <div class="stickers">
+        <img src="https://i.imgur.com/1Q9Z1Zm.png">
+        <img src="https://i.imgur.com/S0Q1dRn.png">
+        <img src="https://i.imgur.com/mD2xYJb.png">
+    </div>
+</div>
+
+<script>
+function mostrarMensagem() {
+    document.getElementById("mensagem").style.display = "block";
+}
+</script>
+
+</body>
+</html>
